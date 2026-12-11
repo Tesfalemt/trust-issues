@@ -1,5 +1,7 @@
 # Trust Issues
 
+**Play: https://tesfalemt.github.io/trust-issues/**
+
 A free browser platformer that lies to you. Just walk to the door: the floor vanishes,
 spikes move, walls shove you and the door runs away.
 
